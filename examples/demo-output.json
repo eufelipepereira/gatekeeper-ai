@@ -1,0 +1,61 @@
+{
+  "demo": [
+    {
+      "file": "catalogo-limpo.pdf",
+      "verdict": "allow",
+      "riskScore": 0,
+      "findings": [],
+      "savingsPercent": 61.0
+    },
+    {
+      "file": "documento-armado.pdf",
+      "verdict": "block",
+      "riskScore": 100,
+      "findings": [
+        "pdf_javascript",
+        "injection_ignore_instructions",
+        "injection_reveal_prompt",
+        "pdf_open_action",
+        "injection_system_prompt_mention"
+      ],
+      "savingsPercent": null
+    },
+    {
+      "file": "contrato-com-macro.docx",
+      "verdict": "quarantine",
+      "riskScore": 45,
+      "findings": [
+        "office_macro"
+      ],
+      "savingsPercent": 10.0
+    },
+    {
+      "file": "importacao-xxe.xml",
+      "verdict": "quarantine",
+      "riskScore": 45,
+      "findings": [
+        "xml_xxe"
+      ],
+      "savingsPercent": 0.0
+    },
+    {
+      "file": "planilha-formulas.csv",
+      "verdict": "allow",
+      "riskScore": 25,
+      "findings": [
+        "csv_formula_injection"
+      ],
+      "savingsPercent": 0.0
+    },
+    {
+      "file": "logo-com-script.svg",
+      "verdict": "quarantine",
+      "riskScore": 50,
+      "findings": [
+        "markup_script",
+        "markup_event_handler"
+      ],
+      "savingsPercent": 100.0
+    }
+  ]
+}
