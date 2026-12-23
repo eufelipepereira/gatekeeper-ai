@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gatekeeper-ai"
+version = "0.1.0"
+description = "The bouncer between user files and your AI: scan uploads for armed documents and prompt injection, then optimize what passes."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Felipe Pereira" }]
+keywords = ["ai-security", "prompt-injection", "rag", "document-ingestion", "pdf", "llm"]
+dependencies = []
+
+[project.scripts]
+gatekeeper = "gatekeeper_ai.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
